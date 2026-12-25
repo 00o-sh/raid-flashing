@@ -8,8 +8,9 @@ theme:
   name: 'material'
   custom_dir: overrides
   palette:
-    primary: 'blue'
-    accent: 'green'
+    primary: 'teal'
+    accent: 'pink'
+    scheme: slate
 
 dev_addr: 192.168.1.27:8000
 nav:
@@ -31,10 +32,6 @@ nav:
         - 'ICX6610 Licensing': '6610.md'
         - 'ICX6650 Licensing': '6650.md'
         - 'ICX7xxx Licensing': '7xxx.md'
-        - 'ADX Licensing': 'adx.md'
-        - 'CES Licensing': 'ces.md'
-        - 'CER Licensing': 'cer.md'
-        - 'MLX Licensing': 'mlx.md'
         - 'JTAG LB6M': 'jtag.md'
         - 'JTAG ICX6610': 'jtag6610.md'
         - 'Hidden Dev Stuff': 'hidden.md'
@@ -46,6 +43,7 @@ nav:
         - 'Introduction': 'perc.md'
         - 'H310 Mini': 'H310.md'
         - 'H710 B0 Mini': 'H710-B0.md'
+        - 'H710 B0 Mini Blade': 'H710-B0-Blade.md'
         - 'H710 D1 Mini': 'H710-D1.md'
         - 'H710 D1 Mini Blade': 'H710-D1-Blade.md'
         - 'H710P B0 Mini': 'H710P-B0.md'
